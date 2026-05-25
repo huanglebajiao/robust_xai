@@ -1,0 +1,9 @@
+torch>=2.0.0
+torchvision
+numpy==1.26.4
+adversarial-robustness-toolbox
+git+https://github.com/RobustBench/robustbench.git
+captum
+gradio
+opencv-python
+pillow
